@@ -1,0 +1,8 @@
+{
+  "name": "openclaw-quest",
+  "version": "2.0.0",
+  "description": "Pixel art terminal visualizer for OpenClaw activity",
+  "bin": { "oq": "./bin/oq.js" },
+  "type": "module",
+  "scripts": { "start": "node bin/oq.js", "demo": "node bin/oq.js --demo" }
+}
